@@ -68,7 +68,7 @@ int yywrap() {
 ```
 # OUTPUT
 
-<img width="1673" height="940" alt="Windows Command Prompt Lexer Output" src="https://github.com/user-attachments/assets/93ee898e-7a09-4c75-a383-fd438b6946f9" />
+<img width="702" height="433" alt="Windows Command Prompt Lexer Output" src="https://github.com/user-attachments/assets/362521cb-ec6a-4278-8d57-219e4346e62d" />
 
 
 # RESULT
