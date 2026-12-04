@@ -68,7 +68,8 @@ int yywrap() {
 ```
 # OUTPUT
 
-<img width="1917" height="1078" alt="696066521-7e5c54a8-a68a-4ae7-9952-3d5712c76913" src="https://github.com/user-attachments/assets/0578428d-3778-417b-8f1d-9593b77b2e6c" />
+<img width="1673" height="940" alt="Windows Command Prompt Lexer Output" src="https://github.com/user-attachments/assets/93ee898e-7a09-4c75-a383-fd438b6946f9" />
+
 
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
